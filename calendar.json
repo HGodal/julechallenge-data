@@ -1,0 +1,244 @@
+{
+ "doors": [
+  {
+   "title": "200 km - 03. desember",
+   "desc": "Dagens luke er 9km.",
+   "earned": true
+  },
+  {
+   "title": "200 km - 02. desember",
+   "desc": "Dagens luke er 7km.",
+   "earned": true
+  },
+  {
+   "title": "200 km - 01. desember",
+   "desc": "Dagens luke er 6km.",
+   "earned": true
+  },
+  {
+   "title": "200 km - 04. desember",
+   "desc": "Dagens luke er 6 km.",
+   "earned": false
+  },
+  {
+   "title": "200 km - 05. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 06. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 07. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 08. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 09. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 10. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 11. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 12. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 13. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 14. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 15. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 16. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 17. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 18. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 19. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 20. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 21. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 22. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 23. desember",
+   "desc": "",
+   "earned": false
+  },
+  {
+   "title": "200 km - 24. desember",
+   "desc": "",
+   "earned": false
+  }
+ ],
+ "days": [
+  {
+   "label": "1. desember",
+   "results": [
+    {
+     "line1": "Tue, 01 Dec 2026 06:42 AM",
+     "line2": "6.05 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:35:19",
+     "source": "Garmin"
+    }
+   ]
+  },
+  {
+   "label": "2. desember",
+   "results": [
+    {
+     "line1": "Wed, 02 Dec 2026 06:50 AM",
+     "line2": "7.13 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:40:30",
+     "source": "Garmin"
+    }
+   ]
+  },
+  {
+   "label": "3. desember",
+   "results": [
+    {
+     "line1": "Thu, 03 Dec 2026 06:53 AM",
+     "line2": "9.09 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:57:20",
+     "source": "Garmin"
+    }
+   ]
+  },
+  {
+   "label": "4. desember",
+   "results": []
+  },
+  {
+   "label": "5. desember",
+   "results": []
+  },
+  {
+   "label": "6. desember",
+   "results": []
+  },
+  {
+   "label": "7. desember",
+   "results": []
+  },
+  {
+   "label": "8. desember",
+   "results": []
+  },
+  {
+   "label": "9. desember",
+   "results": []
+  },
+  {
+   "label": "10. desember",
+   "results": []
+  },
+  {
+   "label": "11. desember",
+   "results": []
+  },
+  {
+   "label": "12. desember",
+   "results": []
+  },
+  {
+   "label": "13. desember",
+   "results": []
+  },
+  {
+   "label": "14. desember",
+   "results": []
+  },
+  {
+   "label": "15. desember",
+   "results": []
+  },
+  {
+   "label": "16. desember",
+   "results": []
+  },
+  {
+   "label": "17. desember",
+   "results": []
+  },
+  {
+   "label": "18. desember",
+   "results": []
+  },
+  {
+   "label": "19. desember",
+   "results": []
+  },
+  {
+   "label": "20. desember",
+   "results": []
+  },
+  {
+   "label": "21. desember",
+   "results": []
+  },
+  {
+   "label": "22. desember",
+   "results": []
+  },
+  {
+   "label": "23. desember",
+   "results": []
+  },
+  {
+   "label": "24. desember",
+   "results": []
+  }
+ ],
+ "fetchedAt": "2026-12-03T16:36:12Z"
+}
