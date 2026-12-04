@@ -157,7 +157,14 @@
   },
   {
    "label": "4. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Fri, 04 Dec 2026 06:34 AM",
+     "line2": "6.07 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:34:20",
+     "source": "Garmin"
+    }
+   ]
   },
   {
    "label": "5. desember",
@@ -240,5 +247,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-04T06:00:07Z"
+ "fetchedAt": "2026-12-04T06:30:08Z"
 }
