@@ -22,7 +22,7 @@
   },
   {
    "title": "200 km - 05. desember",
-   "desc": "",
+   "desc": "Dagens luke er 200km.",
    "earned": false
   },
   {
@@ -247,5 +247,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-04T16:30:06Z"
+ "fetchedAt": "2026-12-04T17:00:12Z"
 }
