@@ -1,6 +1,11 @@
 {
  "doors": [
   {
+   "title": "200 km - 06. desember",
+   "desc": "Dagens luke er 6 km.",
+   "earned": true
+  },
+  {
    "title": "200 km - 05. desember",
    "desc": "Dagens luke er 15km.",
    "earned": true
@@ -24,11 +29,6 @@
    "title": "200 km - 01. desember",
    "desc": "Dagens luke er 6km.",
    "earned": true
-  },
-  {
-   "title": "200 km - 06. desember",
-   "desc": "Dagens luke er 6 km.",
-   "earned": false
   },
   {
    "title": "200 km - 07. desember",
@@ -261,5 +261,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-06T12:00:09Z"
+ "fetchedAt": "2026-12-06T12:30:07Z"
 }
