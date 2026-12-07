@@ -190,7 +190,14 @@
   },
   {
    "label": "7. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Mon, 07 Dec 2026 07:37 AM",
+     "line2": "10.1 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:50:02",
+     "source": "Garmin"
+    }
+   ]
   },
   {
    "label": "8. desember",
@@ -261,5 +268,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-07T07:00:07Z"
+ "fetchedAt": "2026-12-07T07:30:09Z"
 }
