@@ -1,12 +1,22 @@
 {
  "doors": [
   {
-   "title": "200 km - 07. desember",
-   "desc": "Dagens luke er 8 km.",
+   "title": "200 km - 01. desember",
+   "desc": "Dagens luke er 6km.",
    "earned": true
   },
   {
-   "title": "200 km - 06. desember",
+   "title": "200 km - 02. desember",
+   "desc": "Dagens luke er 7km.",
+   "earned": true
+  },
+  {
+   "title": "200 km - 03. desember",
+   "desc": "Dagens luke er 9km.",
+   "earned": true
+  },
+  {
+   "title": "200 km - 04. desember",
    "desc": "Dagens luke er 6 km.",
    "earned": true
   },
@@ -16,23 +26,13 @@
    "earned": true
   },
   {
-   "title": "200 km - 04. desember",
+   "title": "200 km - 06. desember",
    "desc": "Dagens luke er 6 km.",
    "earned": true
   },
   {
-   "title": "200 km - 03. desember",
-   "desc": "Dagens luke er 9km.",
-   "earned": true
-  },
-  {
-   "title": "200 km - 02. desember",
-   "desc": "Dagens luke er 7km.",
-   "earned": true
-  },
-  {
-   "title": "200 km - 01. desember",
-   "desc": "Dagens luke er 6km.",
+   "title": "200 km - 07. desember",
+   "desc": "Dagens luke er 8 km.",
    "earned": true
   },
   {
@@ -268,5 +268,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-07T14:00:06Z"
+ "fetchedAt": "2026-12-07T14:30:07Z"
 }
