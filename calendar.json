@@ -38,11 +38,11 @@
   {
    "title": "200 km - 08. desember",
    "desc": "Dagens luke er 7 km.",
-   "earned": false
+   "earned": true
   },
   {
    "title": "200 km - 09. desember",
-   "desc": "",
+   "desc": "Dagens luke er 6 km.",
    "earned": false
   },
   {
@@ -201,7 +201,14 @@
   },
   {
    "label": "8. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Tue, 08 Dec 2026 01:56 PM",
+     "line2": "7.02 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:32:00",
+     "source": "Manual"
+    }
+   ]
   },
   {
    "label": "9. desember",
@@ -268,5 +275,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-08T16:00:06Z"
+ "fetchedAt": "2026-12-08T16:30:07Z"
 }
