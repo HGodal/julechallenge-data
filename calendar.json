@@ -223,7 +223,20 @@
   },
   {
    "label": "10. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Thu, 10 Dec 2026 07:38 AM",
+     "line2": "2.1 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:22:49",
+     "source": "Garmin"
+    },
+    {
+     "line1": "Thu, 10 Dec 2026 06:31 AM",
+     "line2": "7.17 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:42:44",
+     "source": "Garmin"
+    }
+   ]
   },
   {
    "label": "11. desember",
@@ -282,5 +295,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-10T07:00:06Z"
+ "fetchedAt": "2026-12-10T07:30:09Z"
 }
