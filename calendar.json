@@ -251,7 +251,14 @@
   },
   {
    "label": "12. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Sat, 12 Dec 2026 04:22 PM",
+     "line2": "21.74 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:50:13",
+     "source": "Manual"
+    }
+   ]
   },
   {
    "label": "13. desember",
@@ -302,5 +309,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-12T16:00:08Z"
+ "fetchedAt": "2026-12-12T16:30:09Z"
 }
