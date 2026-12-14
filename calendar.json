@@ -273,7 +273,14 @@
   },
   {
    "label": "14. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Mon, 14 Dec 2026 12:23 PM",
+     "line2": "11.57 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:31:34",
+     "source": "Manual"
+    }
+   ]
   },
   {
    "label": "15. desember",
@@ -316,5 +323,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-14T11:30:07Z"
+ "fetchedAt": "2026-12-14T12:00:08Z"
 }
