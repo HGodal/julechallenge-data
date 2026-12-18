@@ -88,7 +88,7 @@
   {
    "title": "200 km - 18. desember",
    "desc": "Dagens luke er 6 km.",
-   "earned": false
+   "earned": true
   },
   {
    "title": "200 km - 19. desember",
@@ -317,7 +317,14 @@
   },
   {
    "label": "18. desember",
-   "results": []
+   "results": [
+    {
+     "line1": "Fri, 18 Dec 2026 01:40 PM",
+     "line2": "6.04 km Run, Cycle, Swim, Walk, Other",
+     "time": "00:27:33",
+     "source": "Manual"
+    }
+   ]
   },
   {
    "label": "19. desember",
@@ -344,5 +351,5 @@
    "results": []
   }
  ],
- "fetchedAt": "2026-12-18T19:30:08Z"
+ "fetchedAt": "2026-12-18T20:00:06Z"
 }
